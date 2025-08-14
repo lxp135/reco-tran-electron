@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="micGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#007bff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6610f2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#28a745;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#20c997;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#17a2b8;stop-opacity:0.4" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 背景圆形 -->
+  <circle cx="128" cy="128" r="120" fill="#f8f9fa" stroke="#e9ecef" stroke-width="4"/>
+  
+  <!-- 麦克风主体 -->
+  <rect x="108" y="80" width="40" height="60" rx="20" ry="20" fill="url(#micGradient)"/>
+  
+  <!-- 麦克风支架 -->
+  <rect x="125" y="140" width="6" height="30" fill="url(#micGradient)"/>
+  
+  <!-- 麦克风底座 -->
+  <rect x="115" y="170" width="26" height="8" rx="4" ry="4" fill="url(#micGradient)"/>
+  
+  <!-- 声波效果 -->
+  <g stroke="url(#waveGradient)" stroke-width="3" fill="none" opacity="0.7">
+    <!-- 第一层声波 -->
+    <path d="M 150 90 Q 165 110 150 130" stroke-linecap="round"/>
+    <path d="M 106 90 Q 91 110 106 130" stroke-linecap="round"/>
+    
+    <!-- 第二层声波 -->
+    <path d="M 160 80 Q 180 110 160 140" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 96 80 Q 76 110 96 140" stroke-linecap="round" opacity="0.6"/>
+    
+    <!-- 第三层声波 -->
+    <path d="M 170 70 Q 195 110 170 150" stroke-linecap="round" opacity="0.4"/>
+    <path d="M 86 70 Q 61 110 86 150" stroke-linecap="round" opacity="0.4"/>
+  </g>
+  
+  <!-- 文字转换符号 -->
+  <g transform="translate(128, 200)">
+    <!-- 文档图标 -->
+    <rect x="-15" y="-10" width="20" height="16" rx="2" ry="2" fill="#6c757d" opacity="0.8"/>
+    <rect x="-12" y="-7" width="14" height="2" rx="1" ry="1" fill="white"/>
+    <rect x="-12" y="-4" width="10" height="1" rx="0.5" ry="0.5" fill="white"/>
+    <rect x="-12" y="-1" width="12" height="1" rx="0.5" ry="0.5" fill="white"/>
+    
+    <!-- 箭头 -->
+    <path d="M -20 0 L -25 -3 L -25 3 Z" fill="#28a745"/>
+  </g>
+  
+  <!-- 装饰性元素 -->
+  <circle cx="200" cy="60" r="4" fill="#ffc107" opacity="0.6"/>
+  <circle cx="56" cy="200" r="3" fill="#dc3545" opacity="0.6"/>
+  <circle cx="220" cy="180" r="2" fill="#20c997" opacity="0.6"/>
+  
+  <!-- 高光效果 -->
+  <ellipse cx="118" cy="95" rx="8" ry="15" fill="white" opacity="0.3"/>
+</svg>
